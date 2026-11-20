@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://adarshsingh-portfolio.web.app/" target="_blank">
+  <a href="https://adarshsingh.in/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Interactive%203D-blue?style=flat-square&logo=react&logoColor=61DAFB&color=0D6EFD" alt="Portfolio" />
   </a>
   &nbsp;
@@ -133,4 +133,4 @@
 * 💼 **LinkedIn:** [/in/adarshsingh45](https://linkedin.com/in/adarshsingh45)
 * 📊 **Kaggle:** [/adarshsingh45](https://kaggle.com/adarshsingh45)
 * 💻 **LeetCode:** [/u/adarsh_2049](https://leetcode.com/u/adarsh_2049/)
-* 🌐 **Interactive Portfolio:** [adarshsingh-portfolio.web.app](https://adarshsingh-portfolio.web.app/)
+* 🌐 **Interactive Portfolio:** [adarshsingh.in](https://adarshsingh.in/)
