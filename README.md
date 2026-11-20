@@ -132,5 +132,5 @@
 * 📧 **Email:** adarsh2001gop@gmail.com
 * 💼 **LinkedIn:** [/in/adarshsingh45](https://linkedin.com/in/adarshsingh45)
 * 📊 **Kaggle:** [/adarshsingh45](https://kaggle.com/adarshsingh45)
-* 💻 **LeetCode:** [/u/Adarsh2049](https://leetcode.com/u/Adarsh2049/)
+* 💻 **LeetCode:** [/u/adarsh_2049](https://leetcode.com/u/adarsh_2049/)
 * 🌐 **Interactive Portfolio:** [adarshsingh-portfolio.web.app](https://adarshsingh-portfolio.web.app/)
