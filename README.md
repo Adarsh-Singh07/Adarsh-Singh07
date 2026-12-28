@@ -1,3 +1,7 @@
+<!--PROFILE-CARD:START-->
+<p align="center"><img src="profile-card.svg" alt="Adarsh Singh GitHub profile card" width="900"/></p>
+<!--PROFILE-CARD:END-->
+
 <!-- Dynamic Header & Title -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10,0D6EFD,30,0077B5,80,4285F4&height=260&section=header&text=Adarsh%20Singh&fontSize=75&animation=fadeIn&fontAlignY=38&fontName=Righteous" width="100%" alt="Header" />
